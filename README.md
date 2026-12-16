@@ -265,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0182-duplicate-emails](https://github.com/ritesh-shrivastaw/leetcode-100/tree/master/0182-duplicate-emails) |
 | [0183-customers-who-never-order](https://github.com/ritesh-shrivastaw/leetcode-100/tree/master/0183-customers-who-never-order) |
 | [0595-big-countries](https://github.com/ritesh-shrivastaw/leetcode-100/tree/master/0595-big-countries) |
+| [1757-recyclable-and-low-fat-products](https://github.com/ritesh-shrivastaw/leetcode-100/tree/master/1757-recyclable-and-low-fat-products) |
 ## Greedy
 |  |
 | ------- |
